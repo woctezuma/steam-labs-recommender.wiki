@@ -30,3 +30,5 @@ _.forEach(function(e, t) { return _.set(t, e / p) }); var f = [];
 
 _.forEach(function(e, t) { return f.push({ appid: t, score: e }) }),
 ```
+
+Reference: https://steamstore-a.akamaihd.net/public/javascript/applications/interactive_recommender/main.js
